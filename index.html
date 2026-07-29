@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#210d25" />
+    <title>Особенное приглашение</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="opening" id="opening" aria-hidden="true"><div class="opening-flare"></div><div class="opening-copy"><span>♥</span><p>для одного особенного человека</p><strong>Сейчас случится<br />что-то прекрасное</strong></div><div class="opening-panel panel-left"></div><div class="opening-panel panel-right"></div></div>
+    <div class="sky" aria-hidden="true">
+      <div class="aurora aurora-one"></div><div class="aurora aurora-two"></div>
+      <div class="stars" id="stars"></div><div class="floating-hearts" id="floatingHearts"></div>
+    </div>
+    <main class="page-shell" id="page">
+      <section class="invitation-card" id="invitation" aria-label="Приглашение на свидание">
+        <div class="card-glow"></div>
+        <p class="eyebrow">для тебя, с любовью</p>
+        <div class="hero-heart">♥</div>
+        <h1>У меня есть к тебе<br />один важный вопрос<span class="dots">...</span></h1>
+        <div class="question-block" id="questionBlock">
+          <p class="question">Ты пойдёшь со мной<br />на свидание?</p>
+          <div class="details" aria-label="Дата и время">
+            <span>📅 <b>08.08.2026</b></span>
+          </div>
+          <div class="button-area" id="buttonArea">
+            <button class="choice yes" id="yesButton"><span>♥</span> Да</button>
+            <button class="choice no" id="noButton" aria-label="Нет"><span>💔</span> Нет</button>
+          </div>
+        </div>
+        <p class="hint">выбери сердцем</p>
+      </section>
+
+      <section class="celebration" id="celebration" aria-live="polite">
+        <div class="celebration-heart">♥</div>
+        <p class="eyebrow">самый лучший ответ</p>
+        <h2>Ура! Тогда это<br />свидание!</h2>
+        <p class="waiting">Жду тебя 08.08.2026 <span>♥</span></p>
+        <div class="countdown-wrap">
+          <p class="countdown-title">До нашей встречи осталось</p>
+          <div class="countdown" id="countdown">
+            <div><strong id="days">00</strong><span>дней</span></div>
+            <div><strong id="hours">00</strong><span>часов</span></div>
+            <div><strong id="minutes">00</strong><span>минут</span></div>
+            <div><strong id="seconds">00</strong><span>секунд</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
