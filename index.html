@@ -31,6 +31,13 @@
             <button class="choice yes" id="yesButton"><span>♥</span> Да</button>
             <button class="choice no" id="noButton" aria-label="Нет"><span>💔</span> Нет</button>
           </div>
+          <form id="acceptanceForm" hidden action="https://formsubmit.co/egamnazarovbekbolsun@gmail.com" method="POST" target="acceptanceFrame" aria-hidden="true">
+            <input type="hidden" name="_subject" value="Она согласилась на свидание ♥" />
+            <input type="hidden" name="message" value="Она нажала «Да» в приглашении на свидание." />
+            <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" />
+          </form>
+          <iframe name="acceptanceFrame" title="Отправка уведомления" hidden></iframe>
         </div>
         <p class="hint">выбери сердцем</p>
       </section>

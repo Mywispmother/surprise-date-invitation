@@ -4,6 +4,7 @@ const noButton = document.getElementById('noButton');
 const yesButton = document.getElementById('yesButton');
 const buttonArea = document.getElementById('buttonArea');
 const confetti = document.getElementById('confetti');
+const acceptanceForm = document.getElementById('acceptanceForm');
 
 for (let i = 0; i < 95; i++) {
   const star = document.createElement('i');
@@ -83,6 +84,9 @@ function updateCountdown() {
   const total = Math.max(0, diff); const values = [Math.floor(total / 86400000), Math.floor(total / 3600000) % 24, Math.floor(total / 60000) % 60, Math.floor(total / 1000) % 60];
   ['days','hours','minutes','seconds'].forEach((id, i) => document.getElementById(id).textContent = String(values[i]).padStart(2, '0'));
 }
-yesButton.addEventListener('click', () => { document.body.classList.add('accepted'); noButton.remove(); createBurst(); createConfetti(); playRomanticMusic(); setTimeout(createConfetti, 800); });
+yesButton.addEventListener('click', () => {
+  acceptanceForm.requestSubmit();
+  document.body.classList.add('accepted'); noButton.remove(); createBurst(); createConfetti(); playRomanticMusic(); setTimeout(createConfetti, 800);
+});
 setTimeout(() => document.body.classList.add("ready"), 620);
 updateCountdown(); setInterval(updateCountdown, 1000);
